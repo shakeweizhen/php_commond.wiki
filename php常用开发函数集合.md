@@ -3,7 +3,7 @@ Welcome to the php_commond wiki!
 php常用开发函数
 
 1.AES对称加密函数 (AES.PHP)
-  对字符串加密和解密
+  * 对字符串加密和解密
 
 2.格式验证函数 (CheckFormat.php)
   * 验证手机号码
